@@ -11,7 +11,7 @@ An end-to-end **Microsoft Excel** data analysis project for **Ferns and Petals (
 
 ## 📊 Dashboard Preview
 
-![FNP Sales Dashboard](Ferns_and_Petals_Sales_Analysis.PNG)
+![FNP Sales Dashboard]Ferns and Petals Sales Analysis.PNG)
 
 ---
 
