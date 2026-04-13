@@ -1,4 +1,4 @@
-🌸 FNP Sales Analysis — Microsoft Excel Project
+# 🌸 FNP Sales Analysis — Microsoft Excel Project
 
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power%20Query-2C7CD6?style=for-the-badge&logo=microsoft&logoColor=white)
